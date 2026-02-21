@@ -1,0 +1,14 @@
+[
+  { "code": "USD", "name": "US Dollar", "symbol": "$", "type": "fiat", "flag": "🇺🇸", "decimals": 2, "country": "United States" },
+  { "code": "EUR", "name": "Euro", "symbol": "€", "type": "fiat", "flag": "🇪🇺", "decimals": 2, "country": "European Union" },
+  { "code": "GBP", "name": "British Pound", "symbol": "£", "type": "fiat", "flag": "🇬🇧", "decimals": 2, "country": "United Kingdom" },
+  { "code": "NGN", "name": "Nigerian Naira", "symbol": "₦", "type": "fiat", "flag": "🇳🇬", "decimals": 2, "country": "Nigeria" },
+  { "code": "KES", "name": "Kenyan Shilling", "symbol": "KSh", "type": "fiat", "flag": "🇰🇪", "decimals": 2, "country": "Kenya" },
+  { "code": "GHS", "name": "Ghanaian Cedi", "symbol": "₵", "type": "fiat", "flag": "🇬🇭", "decimals": 2, "country": "Ghana" },
+  { "code": "ZAR", "name": "South African Rand", "symbol": "R", "type": "fiat", "flag": "🇿🇦", "decimals": 2, "country": "South Africa" },
+  { "code": "CAD", "name": "Canadian Dollar", "symbol": "C$", "type": "fiat", "flag": "🇨🇦", "decimals": 2, "country": "Canada" },
+  { "code": "AUD", "name": "Australian Dollar", "symbol": "A$", "type": "fiat", "flag": "🇦🇺", "decimals": 2, "country": "Australia" },
+  { "code": "USDT", "name": "Tether", "symbol": "₮", "type": "stablecoin", "decimals": 6, "network": "Ethereum / Tron" },
+  { "code": "USDC", "name": "USD Coin", "symbol": "USDC", "type": "stablecoin", "decimals": 6, "network": "Ethereum / Solana" },
+  { "code": "DAI", "name": "Dai", "symbol": "DAI", "type": "stablecoin", "decimals": 18, "network": "Ethereum" }
+]

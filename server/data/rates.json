@@ -1,0 +1,22 @@
+{
+  "USD/EUR": { "rate": 0.9215, "change24h": -0.0023, "high24h": 0.9250, "low24h": 0.9180, "volume24h": 5420000000 },
+  "USD/GBP": { "rate": 0.7892, "change24h": 0.0015, "high24h": 0.7920, "low24h": 0.7860, "volume24h": 3150000000 },
+  "USD/NGN": { "rate": 1580.50, "change24h": 12.30, "high24h": 1590.00, "low24h": 1565.00, "volume24h": 890000000 },
+  "USD/KES": { "rate": 129.45, "change24h": -0.35, "high24h": 130.10, "low24h": 128.90, "volume24h": 245000000 },
+  "USD/GHS": { "rate": 15.82, "change24h": 0.08, "high24h": 15.95, "low24h": 15.70, "volume24h": 120000000 },
+  "USD/ZAR": { "rate": 18.24, "change24h": -0.12, "high24h": 18.45, "low24h": 18.10, "volume24h": 780000000 },
+  "USD/CAD": { "rate": 1.3645, "change24h": 0.0032, "high24h": 1.3680, "low24h": 1.3600, "volume24h": 2100000000 },
+  "USD/AUD": { "rate": 1.5342, "change24h": -0.0018, "high24h": 1.5380, "low24h": 1.5290, "volume24h": 1800000000 },
+  "EUR/GBP": { "rate": 0.8565, "change24h": 0.0008, "high24h": 0.8590, "low24h": 0.8540, "volume24h": 1200000000 },
+  "EUR/NGN": { "rate": 1715.20, "change24h": 8.50, "high24h": 1725.00, "low24h": 1700.00, "volume24h": 320000000 },
+  "GBP/NGN": { "rate": 2002.80, "change24h": 15.60, "high24h": 2015.00, "low24h": 1985.00, "volume24h": 280000000 },
+  "GBP/EUR": { "rate": 1.1675, "change24h": -0.0012, "high24h": 1.1700, "low24h": 1.1650, "volume24h": 1100000000 },
+  "USD/USDT": { "rate": 1.0002, "change24h": 0.0001, "high24h": 1.0005, "low24h": 0.9998, "volume24h": 48000000000 },
+  "USD/USDC": { "rate": 1.0000, "change24h": 0.0000, "high24h": 1.0002, "low24h": 0.9999, "volume24h": 12000000000 },
+  "USD/DAI": { "rate": 1.0003, "change24h": -0.0001, "high24h": 1.0006, "low24h": 0.9997, "volume24h": 3500000000 },
+  "USDT/NGN": { "rate": 1580.18, "change24h": 11.80, "high24h": 1589.00, "low24h": 1564.00, "volume24h": 950000000 },
+  "USDC/NGN": { "rate": 1579.90, "change24h": 12.10, "high24h": 1588.50, "low24h": 1563.50, "volume24h": 420000000 },
+  "USDT/KES": { "rate": 129.42, "change24h": -0.30, "high24h": 130.05, "low24h": 128.85, "volume24h": 180000000 },
+  "USDT/GHS": { "rate": 15.81, "change24h": 0.07, "high24h": 15.93, "low24h": 15.69, "volume24h": 85000000 },
+  "EUR/USD": { "rate": 1.0852, "change24h": 0.0027, "high24h": 1.0890, "low24h": 1.0810, "volume24h": 5420000000 }
+}
