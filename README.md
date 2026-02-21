@@ -13,7 +13,7 @@ A responsive foreign exchange (FX) web application with stablecoin payin/payout 
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/capera.git
+git clone https://github.com/Dmomoh6/capera.git
 cd capera
 
 # Install dependencies

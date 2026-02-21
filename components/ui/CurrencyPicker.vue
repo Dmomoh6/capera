@@ -21,9 +21,11 @@
           }
         "
       >
-        <span v-if="selectedCurrency" class="text-xl leading-none">{{
-          selectedCurrency.flag || "₿"
-        }}</span>
+        <UiCurrencyFlag
+          v-if="selectedCurrency"
+          :currency-code="selectedCurrency.code"
+          size="32x24"
+        />
         <div v-if="selectedCurrency" class="flex-1 min-w-0">
           <span class="text-sm font-semibold text-gray-900">{{
             selectedCurrency.code
@@ -84,7 +86,7 @@
               ]"
               @click="select(currency.code)"
             >
-              <span class="text-lg">{{ currency.flag }}</span>
+              <UiCurrencyFlag :currency-code="currency.code" size="24x18" />
               <div class="flex-1 flex-wrap gap-2 flex items-center">
                 <span class="text-sm font-medium">{{ currency.code }}</span>
                 <span class="text-xs text-gray-500 ml-2">{{
@@ -131,10 +133,7 @@
               ]"
               @click="select(currency.code)"
             >
-              <span
-                class="w-7 h-7 rounded-full bg-gray-100 flex items-center justify-center text-xs font-bold text-gray-600"
-                >{{ currency.code.charAt(0) }}</span
-              >
+              <UiCurrencyFlag :currency-code="currency.code" size="24x18" />
               <div class="flex-1 flex-wrap gap-2 flex">
                 <span class="text-sm font-medium">{{ currency.code }}</span>
                 <span class="text-xs text-gray-500 ml-2">{{

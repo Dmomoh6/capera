@@ -2,11 +2,11 @@
   <div class="card-hover p-5 group cursor-pointer" @click="$emit('select', rate.pair)">
     <div class="flex items-center justify-between mb-3">
       <div class="flex items-center gap-2">
-        <span class="text-lg">{{ sourceFlag }}</span>
-        <svg class="w-3.5 h-3.5 text-gray-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <UiCurrencyFlag :currency-code="rate.source" size="24x18" />
+        <svg class="w-3.5 h-3.5 text-gray-300 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
         </svg>
-        <span class="text-lg">{{ targetFlag }}</span>
+        <UiCurrencyFlag :currency-code="rate.target" size="24x18" />
       </div>
       <AppBadge :color="rate.changePercent24h >= 0 ? 'green' : 'red'">
         {{ rate.changePercent24h >= 0 ? '↑' : '↓' }}
@@ -32,7 +32,6 @@
 
 <script setup lang="ts">
 import type { ExchangeRate } from '~/types'
-import { CURRENCY_FLAGS } from '~/utils/constants'
 import { formatRate } from '~/utils/formatters'
 
 const props = defineProps<{
@@ -41,8 +40,6 @@ const props = defineProps<{
 
 defineEmits(['select'])
 
-const sourceFlag = computed(() => CURRENCY_FLAGS[props.rate.source] || '💱')
-const targetFlag = computed(() => CURRENCY_FLAGS[props.rate.target] || '💱')
 const formattedRate = computed(() => formatRate(props.rate.rate, props.rate.rate > 100 ? 2 : 4))
 
 function formatVolume(vol: number): string {
